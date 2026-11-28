@@ -1,0 +1,7 @@
+services:
+  servidor:
+    build: .
+    container_name: batalla_naval_servidor
+    ports:
+      - "5000:5000"
+    restart: unless-stopped
